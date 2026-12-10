@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- For a real run, download this plist from YOUR Firebase project. -->
+  <key>BUNDLE_ID</key><string>org.example.rallytics</string>
+  <key>PROJECT_ID</key><string>example-rallytics</string>
+  <key>API_KEY</key><string>REPLACE_WITH_YOUR_FIREBASE_IOS_API_KEY</string>
+  <key>GOOGLE_APP_ID</key><string>REPLACE_WITH_YOUR_FIREBASE_IOS_APP_ID</string>
+  <key>GCM_SENDER_ID</key><string>000000000000</string>
+  <key>PLIST_VERSION</key><string>1</string>
+</dict>
+</plist>

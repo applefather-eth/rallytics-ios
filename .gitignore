@@ -1,0 +1,20 @@
+# Local Apple and Firebase settings
+ios/Config/Local.xcconfig
+**/GoogleService-Info.plist
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.pem
+*.xcarchive
+*.ipa
+*.mov
+*.mp4
+models/*.mlpackage/
+models/*.pt
+.DS_Store

@@ -1,0 +1,23 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSPhotoLibraryUsageDescription": {
+      "localizations": {
+        "en": {"stringUnit":{"state":"translated","value":"Show your match videos and mark videos already uploaded to Rallytics."}},
+        "vi": {"stringUnit":{"state":"translated","value":"Hiển thị video trận đấu và đánh dấu những video bạn đã tải lên Rallytics."}}
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "localizations": {
+        "en": {"stringUnit":{"state":"translated","value":"Save your selected badminton rally as a video clip."}},
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép Rallytics lưu pha cầu bạn chọn thành video trong Ảnh."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

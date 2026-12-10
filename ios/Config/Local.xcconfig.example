@@ -1,0 +1,9 @@
+// Use your own Firebase iOS app, backend, Apple team and RevenueCat SDK key.
+RALLYTICS_BUNDLE_IDENTIFIER = org.example.rallytics
+RALLYTICS_DEVELOPMENT_TEAM =
+RALLYTICS_GOOGLE_CALLBACK_SCHEME = org.example.rallytics.google-oauth
+RALLYTICS_REVENUECAT_API_KEY =
+// The $() expansion keeps // from turning into an xcconfig comment.
+RALLYTICS_BALANCE_URL = https:/$()/api.example.invalid/analysis-balance
+RALLYTICS_SHARE_HOST = app.example.invalid
+RALLYTICS_LEGACY_BACKEND_URL =

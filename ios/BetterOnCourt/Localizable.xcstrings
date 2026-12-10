@@ -1,0 +1,3156 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Long rallies": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha cầu dài"
+          }
+        }
+      }
+    },
+    "Preparing original video upload…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chuẩn bị tải video gốc lên…"
+          }
+        }
+      }
+    },
+    "Original video uploaded": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tải video gốc lên"
+          }
+        }
+      }
+    },
+    "Scoring streaks": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuỗi ghi điểm"
+          }
+        }
+      }
+    },
+    "Comebacks": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lội ngược dòng"
+          }
+        }
+      }
+    },
+    "From matches": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Từ trận đấu"
+          }
+        }
+      }
+    },
+    "Highlights appear here after a match is analyzed.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các pha hay sẽ xuất hiện ở đây sau khi trận đấu được phân tích."
+          }
+        }
+      }
+    },
+    "Tap the bookmark beside a highlight to keep it here.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm vào dấu trang cạnh một pha hay để lưu vào đây."
+          }
+        }
+      }
+    },
+    "Sign in to see your highlights.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập để xem các pha hay của bạn."
+          }
+        }
+      }
+    },
+    "Clip saved to Photos.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã lưu clip vào Ảnh."
+          }
+        }
+      }
+    },
+    "Prepare to share": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chuẩn bị chia sẻ"
+          }
+        }
+      }
+    },
+    "Support": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hỗ trợ"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt"
+          }
+        }
+      }
+    },
+    "No saved highlights": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có pha hay đã lưu"
+          }
+        }
+      }
+    },
+    "Add video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm video"
+          }
+        }
+      }
+    },
+    "Profile": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cá nhân"
+          }
+        }
+      }
+    },
+    "Refresh": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Làm mới"
+          }
+        }
+      }
+    },
+    "10 bonus minutes awarded.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã cộng 10 phút thưởng."
+          }
+        }
+      }
+    },
+    "Referral code linked to your account.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã giới thiệu đã được lưu vào tài khoản của bạn."
+          }
+        }
+      }
+    },
+    "Use a code to support the person who referred you on your next purchase.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập mã để ủng hộ người giới thiệu bạn trong lần mua tiếp theo."
+          }
+        }
+      }
+    },
+    "Get 10 extra analysis minutes with a referral code on your first Pro purchase.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mua Pro lần đầu với mã giới thiệu để nhận thêm 10 phút phân tích."
+          }
+        }
+      }
+    },
+    "Apply": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Áp dụng"
+          }
+        }
+      }
+    },
+    "Enter referral code": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhập mã giới thiệu"
+          }
+        }
+      }
+    },
+    "Referral code": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mã giới thiệu"
+          }
+        }
+      }
+    },
+    "%@ after analysis": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Còn %@ sau khi phân tích"
+          }
+        }
+      }
+    },
+    "%@ available": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Còn %@"
+          }
+        }
+      }
+    },
+    "%@ credit": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ tín dụng"
+          }
+        }
+      }
+    },
+    "%@ credits": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ tín dụng"
+          }
+        }
+      }
+    },
+    "%@ more needed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần thêm %@"
+          }
+        }
+      }
+    },
+    "%@ saved to Photos.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã lưu %@ vào Ảnh."
+          }
+        }
+      }
+    },
+    "%@ won %lld straight points to close it out.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ghi %lld điểm liên tiếp để kết thúc trận."
+          }
+        }
+      }
+    },
+    "%@ won %lld straight points.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ghi %lld điểm liên tiếp."
+          }
+        }
+      }
+    },
+    "%@ won the point": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ghi điểm"
+          }
+        }
+      }
+    },
+    "%@ · %lld straight": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %lld điểm liên tiếp"
+          }
+        }
+      }
+    },
+    "%@ · ~%lld min left": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · còn khoảng %lld phút"
+          }
+        }
+      }
+    },
+    "%lld of 4 · %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld/4 · %@"
+          }
+        }
+      }
+    },
+    "%lld rallies": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pha cầu"
+          }
+        }
+      }
+    },
+    "%lld rallies recorded.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã ghi nhận %lld pha cầu."
+          }
+        }
+      }
+    },
+    "%lld to %lld": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld trên %lld"
+          }
+        }
+      }
+    },
+    "%lld win streak": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thắng %lld trận liên tiếp"
+          }
+        }
+      }
+    },
+    "/ week": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "/ tuần"
+          }
+        }
+      }
+    },
+    "/ year": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "/ năm"
+          }
+        }
+      }
+    },
+    "1 credit = 1 minute of video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 tín dụng = 1 phút video"
+          }
+        }
+      }
+    },
+    "100 credits": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "100 tín dụng"
+          }
+        }
+      }
+    },
+    "2,500 total analysis minutes": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng cộng 2.500 phút phân tích"
+          }
+        }
+      }
+    },
+    "30 credits": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 tín dụng"
+          }
+        }
+      }
+    },
+    "40 analysis minutes each week": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "40 phút phân tích mỗi tuần"
+          }
+        }
+      }
+    },
+    "70 analysis minutes each month": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "70 phút phân tích mỗi tháng"
+          }
+        }
+      }
+    },
+    "9 zones": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "9 vùng"
+          }
+        }
+      }
+    },
+    "Add %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nạp %@"
+          }
+        }
+      }
+    },
+    "Add credits": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nạp tín dụng"
+          }
+        }
+      }
+    },
+    "Add your first match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thêm trận đầu tiên"
+          }
+        }
+      }
+    },
+    "Adjust court": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Căn sân"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tất cả"
+          }
+        }
+      }
+    },
+    "Allow Rallytics to add clips to Photos in Settings.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép Rallytics thêm video vào Ảnh trong Cài đặt."
+          }
+        }
+      }
+    },
+    "Analysis": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích"
+          }
+        }
+      }
+    },
+    "Analyze movement": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích di chuyển"
+          }
+        }
+      }
+    },
+    "Analyze video?": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích video?"
+          }
+        }
+      }
+    },
+    "Analyze · %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích · %@"
+          }
+        }
+      }
+    },
+    "Analyze ›": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích ›"
+          }
+        }
+      }
+    },
+    "Analyzing": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang phân tích"
+          }
+        }
+      }
+    },
+    "Analyzing video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang phân tích video"
+          }
+        }
+      }
+    },
+    "Another frame": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi khung hình"
+          }
+        }
+      }
+    },
+    "Anyone with the link can watch in Rallytics. Creating a new link replaces the previous one.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ai có liên kết đều có thể xem trong Rallytics. Liên kết mới sẽ thay thế liên kết cũ."
+          }
+        }
+      }
+    },
+    "App Store price unavailable.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa lấy được giá từ App Store."
+          }
+        }
+      }
+    },
+    "Available credits": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tín dụng còn lại"
+          }
+        }
+      }
+    },
+    "Badminton match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trận cầu lông"
+          }
+        }
+      }
+    },
+    "Buffering…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải…"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hủy"
+          }
+        }
+      }
+    },
+    "Change frame": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi khung hình"
+          }
+        }
+      }
+    },
+    "Change video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đổi video"
+          }
+        }
+      }
+    },
+    "Check the corner order and tap Undo to correct it.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra thứ tự các góc sân. Chạm Hoàn tác để chỉnh lại."
+          }
+        }
+      }
+    },
+    "Check the lines against the court.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm tra xem các đường kẻ đã khớp với sân chưa."
+          }
+        }
+      }
+    },
+    "Checking cost…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tính chi phí…"
+          }
+        }
+      }
+    },
+    "Checking movement…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang kiểm tra dữ liệu di chuyển…"
+          }
+        }
+      }
+    },
+    "Checking points": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang kiểm tra điểm"
+          }
+        }
+      }
+    },
+    "Checking upload": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang kiểm tra lượt tải lên"
+          }
+        }
+      }
+    },
+    "Choose a video up to 4 GB.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn video có dung lượng tối đa 4 GB."
+          }
+        }
+      }
+    },
+    "Choose a video up to 60 minutes long.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn video dài tối đa 60 phút."
+          }
+        }
+      }
+    },
+    "Choosing Analyze uploads match data to Rallytics and sends selected video frames to OpenAI for scoring.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khi bạn chọn Phân tích, dữ liệu trận sẽ được tải lên Rallytics và một số khung hình sẽ được gửi đến OpenAI để tính điểm."
+          }
+        }
+      }
+    },
+    "Clear selection": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bỏ chọn"
+          }
+        }
+      }
+    },
+    "Clip options": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chọn đoạn video"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng"
+          }
+        }
+      }
+    },
+    "Close player": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đóng trình phát"
+          }
+        }
+      }
+    },
+    "Collapse match info": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thu gọn thông tin trận"
+          }
+        }
+      }
+    },
+    "Comeback · %lld points": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lội ngược dòng · %lld điểm"
+          }
+        }
+      }
+    },
+    "Could not open video.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không mở được video."
+          }
+        }
+      }
+    },
+    "Could not read the entire match.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được toàn bộ video trận đấu."
+          }
+        }
+      }
+    },
+    "Could not save %@.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không lưu được %@."
+          }
+        }
+      }
+    },
+    "Couldn’t calculate the credit cost for this video.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tính được chi phí phân tích video này."
+          }
+        }
+      }
+    },
+    "Couldn’t load your credit balance.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tải được số dư tín dụng."
+          }
+        }
+      }
+    },
+    "Couldn’t open match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không mở được trận"
+          }
+        }
+      }
+    },
+    "Court alignment": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Căn chỉnh sân"
+          }
+        }
+      }
+    },
+    "Creating heatmap": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tạo bản đồ nhiệt"
+          }
+        }
+      }
+    },
+    "Current plan · %@ Pro": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói hiện tại · %@ Pro"
+          }
+        }
+      }
+    },
+    "Current plan · Pro": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói hiện tại · Pro"
+          }
+        }
+      }
+    },
+    "DATE UNKNOWN": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CHƯA RÕ NGÀY"
+          }
+        }
+      }
+    },
+    "Delete match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa trận"
+          }
+        }
+      }
+    },
+    "Delete match?": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa trận này?"
+          }
+        }
+      }
+    },
+    "Density": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mật độ"
+          }
+        }
+      }
+    },
+    "Discard": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bỏ"
+          }
+        }
+      }
+    },
+    "Display name": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên hiển thị"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xong"
+          }
+        }
+      }
+    },
+    "Downloading movement video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải video di chuyển"
+          }
+        }
+      }
+    },
+    "Downloading video · %lld%%": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải video · %lld%%"
+          }
+        }
+      }
+    },
+    "During rallies": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trong pha cầu"
+          }
+        }
+      }
+    },
+    "Enter full screen": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem toàn màn hình"
+          }
+        }
+      }
+    },
+    "Exit full screen": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thoát toàn màn hình"
+          }
+        }
+      }
+    },
+    "Expand match info": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở rộng thông tin trận"
+          }
+        }
+      }
+    },
+    "Extracting match frames": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chuẩn bị hình ảnh"
+          }
+        }
+      }
+    },
+    "Far left": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc xa bên trái"
+          }
+        }
+      }
+    },
+    "Far right": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc xa bên phải"
+          }
+        }
+      }
+    },
+    "Finding players…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tìm người chơi…"
+          }
+        }
+      }
+    },
+    "Finding rallies": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tìm các pha cầu"
+          }
+        }
+      }
+    },
+    "Finishing your score": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang hoàn tất bảng điểm"
+          }
+        }
+      }
+    },
+    "Full video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cả video"
+          }
+        }
+      }
+    },
+    "Heatmap unavailable": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có bản đồ nhiệt"
+          }
+        }
+      }
+    },
+    "Highlight saved in Rallytics.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã lưu pha hay trong Rallytics."
+          }
+        }
+      }
+    },
+    "Highlight unavailable": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không mở được pha hay"
+          }
+        }
+      }
+    },
+    "Highlights": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Highlights"
+          }
+        }
+      }
+    },
+    "How to read the scores": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cách đọc bảng điểm"
+          }
+        }
+      }
+    },
+    "L": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Th"
+          }
+        }
+      }
+    },
+    "LATEST MATCH": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TRẬN GẦN NHẤT"
+          }
+        }
+      }
+    },
+    "LOST": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "THUA"
+          }
+        }
+      }
+    },
+    "Lifetime": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trọn đời"
+          }
+        }
+      }
+    },
+    "Loading heatmap": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải bản đồ nhiệt"
+          }
+        }
+      }
+    },
+    "Loading matches": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải danh sách trận"
+          }
+        }
+      }
+    },
+    "Loading movement": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải dữ liệu di chuyển"
+          }
+        }
+      }
+    },
+    "Loading your plan": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải gói của bạn"
+          }
+        }
+      }
+    },
+    "Longest": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dài nhất"
+          }
+        }
+      }
+    },
+    "Longest rally": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha dài nhất"
+          }
+        }
+      }
+    },
+    "MATCHES": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TRẬN"
+          }
+        }
+      }
+    },
+    "MIN PLAY": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PHÚT CHƠI"
+          }
+        }
+      }
+    },
+    "Manage purchases": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quản lý giao dịch"
+          }
+        }
+      }
+    },
+    "Manage subscription": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quản lý gói đăng ký"
+          }
+        }
+      }
+    },
+    "Match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trận đấu"
+          }
+        }
+      }
+    },
+    "Match analysis could not finish": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa thể hoàn tất phân tích trận"
+          }
+        }
+      }
+    },
+    "Match frame with calibrated court lines": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khung hình có đường sân đã căn chỉnh"
+          }
+        }
+      }
+    },
+    "Match info": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thông tin trận"
+          }
+        }
+      }
+    },
+    "Match name": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên trận"
+          }
+        }
+      }
+    },
+    "Match sharing is unavailable. Try again.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa thể chia sẻ trận. Hãy thử lại."
+          }
+        }
+      }
+    },
+    "Match video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video trận đấu"
+          }
+        }
+      }
+    },
+    "Matches": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trận đấu"
+          }
+        }
+      }
+    },
+    "Movement": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di chuyển"
+          }
+        }
+      }
+    },
+    "Movement analysis could not finish.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa thể hoàn tất phân tích di chuyển."
+          }
+        }
+      }
+    },
+    "Movement queued": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ phân tích di chuyển"
+          }
+        }
+      }
+    },
+    "Movement · Set court in match details": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di chuyển · Căn sân trong chi tiết trận"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên"
+          }
+        }
+      }
+    },
+    "Near left": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc gần bên trái"
+          }
+        }
+      }
+    },
+    "Near right": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Góc gần bên phải"
+          }
+        }
+      }
+    },
+    "Needs review": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần xem lại"
+          }
+        }
+      }
+    },
+    "Never expires": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không hết hạn"
+          }
+        }
+      }
+    },
+    "No active plan or remaining credits were found.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có gói đang hoạt động hoặc tín dụng còn lại."
+          }
+        }
+      }
+    },
+    "No matching rallies": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có pha cầu phù hợp"
+          }
+        }
+      }
+    },
+    "No observations": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có dữ liệu"
+          }
+        }
+      }
+    },
+    "No video track found.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video này không có hình ảnh."
+          }
+        }
+      }
+    },
+    "No videos in this filter": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không có video phù hợp"
+          }
+        }
+      }
+    },
+    "OPP": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ĐỐI THỦ"
+          }
+        }
+      }
+    },
+    "Off": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tắt"
+          }
+        }
+      }
+    },
+    "On": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật"
+          }
+        }
+      }
+    },
+    "Open this match on the iPhone that uploaded it to share the original video.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở trận trên iPhone đã tải video lên để chia sẻ bản gốc."
+          }
+        }
+      }
+    },
+    "Open this match on the iPhone with its original video.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở trận này trên iPhone có video gốc."
+          }
+        }
+      }
+    },
+    "Opening video…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang mở video…"
+          }
+        }
+      }
+    },
+    "Opponent": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đối thủ"
+          }
+        }
+      }
+    },
+    "Optional. You can also choose your side after analysis.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không bắt buộc. Bạn cũng có thể chọn bên sau khi phân tích."
+          }
+        }
+      }
+    },
+    "Pause": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tạm dừng"
+          }
+        }
+      }
+    },
+    "Plan & credits": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói và tín dụng"
+          }
+        }
+      }
+    },
+    "Play": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phát"
+          }
+        }
+      }
+    },
+    "Play latest match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phát trận gần nhất"
+          }
+        }
+      }
+    },
+    "Playback volume": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Âm lượng phát"
+          }
+        }
+      }
+    },
+    "Player": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Người chơi"
+          }
+        }
+      }
+    },
+    "Player position heatmap": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bản đồ nhiệt vị trí người chơi"
+          }
+        }
+      }
+    },
+    "Position density": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mật độ vị trí"
+          }
+        }
+      }
+    },
+    "Preparation paused. Reopen the app to continue.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tạm dừng chuẩn bị. Mở lại ứng dụng để tiếp tục."
+          }
+        }
+      }
+    },
+    "Preparation paused. Tap Retry to continue.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tạm dừng chuẩn bị. Chạm Thử lại để tiếp tục."
+          }
+        }
+      }
+    },
+    "Preparing frames for upload": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chuẩn bị ảnh để tải lên"
+          }
+        }
+      }
+    },
+    "Preparing match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chuẩn bị trận"
+          }
+        }
+      }
+    },
+    "Preparing video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chuẩn bị video"
+          }
+        }
+      }
+    },
+    "Preparing your match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chuẩn bị trận"
+          }
+        }
+      }
+    },
+    "Preview video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem trước video"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quyền riêng tư"
+          }
+        }
+      }
+    },
+    "Purchased credits never expire.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tín dụng mua thêm không hết hạn."
+          }
+        }
+      }
+    },
+    "Queued": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ"
+          }
+        }
+      }
+    },
+    "Queued for analysis": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ phân tích"
+          }
+        }
+      }
+    },
+    "RALLY WIN": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "THẮNG PHA"
+          }
+        }
+      }
+    },
+    "Rallies": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các pha cầu"
+          }
+        }
+      }
+    },
+    "Rallies %lld–%lld": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha %lld–%lld"
+          }
+        }
+      }
+    },
+    "Rally %lld": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha %lld"
+          }
+        }
+      }
+    },
+    "Rally %lld · %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha %lld · %@"
+          }
+        }
+      }
+    },
+    "Rally %lld, %@, %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha %lld, %@, %@"
+          }
+        }
+      }
+    },
+    "Rally %lld, %@, You %@, Opponent %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha %lld, %@, bạn %@, đối thủ %@"
+          }
+        }
+      }
+    },
+    "Rally timeline": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dòng thời gian các pha cầu"
+          }
+        }
+      }
+    },
+    "Rallytics sends match frames to OpenAI for scoring when you choose Analyze.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khi bạn chọn Phân tích, Rallytics sẽ gửi khung hình trận đấu đến OpenAI để tính điểm."
+          }
+        }
+      }
+    },
+    "Recent": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gần đây"
+          }
+        }
+      }
+    },
+    "Remove %@ and its analysis from Rallytics? Your video in Photos is kept.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa %@ và kết quả phân tích khỏi Rallytics? Video trong Ảnh vẫn được giữ lại."
+          }
+        }
+      }
+    },
+    "Remove saved clip": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa pha đã lưu"
+          }
+        }
+      }
+    },
+    "Replay your rallies and see how each point was won.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem lại từng pha cầu và cách hai bên ghi điểm."
+          }
+        }
+      }
+    },
+    "Requested": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã yêu cầu"
+          }
+        }
+      }
+    },
+    "Restore Purchases": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục giao dịch"
+          }
+        }
+      }
+    },
+    "Resume the pending upload first.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy tiếp tục lượt tải lên đang chờ trước."
+          }
+        }
+      }
+    },
+    "Retry analysis": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích lại"
+          }
+        }
+      }
+    },
+    "Retry balance": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải lại số dư"
+          }
+        }
+      }
+    },
+    "Retry heatmap": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải lại bản đồ nhiệt"
+          }
+        }
+      }
+    },
+    "Retry movement analysis": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phân tích lại di chuyển"
+          }
+        }
+      }
+    },
+    "Retry sync": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đồng bộ lại"
+          }
+        }
+      }
+    },
+    "Retry upload": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải lên lại"
+          }
+        }
+      }
+    },
+    "Retry video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mở lại video"
+          }
+        }
+      }
+    },
+    "Review": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cần xem lại"
+          }
+        }
+      }
+    },
+    "Review your game\nwith Rallytics": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem lại trận đấu\ncùng Rallytics"
+          }
+        }
+      }
+    },
+    "SET": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VÁN"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu"
+          }
+        }
+      }
+    },
+    "Save and analyze": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu và phân tích"
+          }
+        }
+      }
+    },
+    "Save clip to Photos": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu đoạn này vào Ảnh"
+          }
+        }
+      }
+    },
+    "Save clip · %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu đoạn · %@"
+          }
+        }
+      }
+    },
+    "Save clip · %lld rallies": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu đoạn · %lld pha"
+          }
+        }
+      }
+    },
+    "Save clip · 1 rally": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu đoạn · 1 pha"
+          }
+        }
+      }
+    },
+    "Save highlight": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu pha hay"
+          }
+        }
+      }
+    },
+    "Save highlight to Photos": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu pha hay vào Ảnh"
+          }
+        }
+      }
+    },
+    "Save in Rallytics": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu trong Rallytics"
+          }
+        }
+      }
+    },
+    "Save selected range": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lưu các pha đã chọn"
+          }
+        }
+      }
+    },
+    "Saved highlights": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pha hay đã lưu"
+          }
+        }
+      }
+    },
+    "Saving %@…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang lưu %@…"
+          }
+        }
+      }
+    },
+    "Saving original": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang lưu video gốc"
+          }
+        }
+      }
+    },
+    "Score": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Điểm số"
+          }
+        }
+      }
+    },
+    "Score progression": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diễn biến tỉ số"
+          }
+        }
+      }
+    },
+    "Score unavailable": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có tỉ số"
+          }
+        }
+      }
+    },
+    "Select range": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn nhiều pha"
+          }
+        }
+      }
+    },
+    "Select range from here": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn từ pha này"
+          }
+        }
+      }
+    },
+    "Selected": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã chọn"
+          }
+        }
+      }
+    },
+    "Selected player": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Người chơi đã chọn"
+          }
+        }
+      }
+    },
+    "Send invitation": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gửi lời mời"
+          }
+        }
+      }
+    },
+    "Set court corners": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn góc sân"
+          }
+        }
+      }
+    },
+    "Share match": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chia sẻ trận"
+          }
+        }
+      }
+    },
+    "Sharing stopped.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã ngừng chia sẻ."
+          }
+        }
+      }
+    },
+    "Show video controls": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiện nút điều khiển video"
+          }
+        }
+      }
+    },
+    "Side %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bên %@"
+          }
+        }
+      }
+    },
+    "Side A's lead after each rally": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chênh lệch điểm của bên A sau mỗi pha"
+          }
+        }
+      }
+    },
+    "Sign in again and retry.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập lại rồi thử lại."
+          }
+        }
+      }
+    },
+    "Sign in again to load this video.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập lại để tải video."
+          }
+        }
+      }
+    },
+    "Total playback time": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tổng thời lượng phát"
+          }
+        }
+      }
+    },
+    "Skip dead time": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bỏ qua thời gian nghỉ"
+          }
+        }
+      }
+    },
+    "Start with %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn %@"
+          }
+        }
+      }
+    },
+    "Stop sharing": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ngừng chia sẻ"
+          }
+        }
+      }
+    },
+    "Stop upload": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dừng tải lên"
+          }
+        }
+      }
+    },
+    "Sync failed · %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đồng bộ thất bại · %@"
+          }
+        }
+      }
+    },
+    "TODAY": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HÔM NAY"
+          }
+        }
+      }
+    },
+    "Tap another player on the court to change your selection.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm vào người khác trên sân để chọn lại."
+          }
+        }
+      }
+    },
+    "Tap the first rally.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm vào pha đầu tiên."
+          }
+        }
+      }
+    },
+    "Tap the last rally.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm vào pha cuối cùng."
+          }
+        }
+      }
+    },
+    "Tap where each short service line meets the outer doubles sideline.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm vào giao điểm của vạch giao cầu ngắn và đường biên dọc ngoài cùng."
+          }
+        }
+      }
+    },
+    "Tap yourself on court": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chạm vào bạn trên sân"
+          }
+        }
+      }
+    },
+    "Terms & Privacy": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Điều khoản & quyền riêng tư"
+          }
+        }
+      }
+    },
+    "Terms of Use": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Điều khoản sử dụng"
+          }
+        }
+      }
+    },
+    "The original video could not be opened.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không mở được video gốc."
+          }
+        }
+      }
+    },
+    "The original video is available on the iPhone that added this match.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video gốc nằm trên iPhone đã thêm trận này."
+          }
+        }
+      }
+    },
+    "The original video is unavailable.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy video gốc."
+          }
+        }
+      }
+    },
+    "The player tracking model could not be loaded.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tải được mô hình theo dõi người chơi."
+          }
+        }
+      }
+    },
+    "The prepared video exceeds the upload limit.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video đã chuẩn bị vượt quá giới hạn tải lên."
+          }
+        }
+      }
+    },
+    "This video could not be opened.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không mở được video này."
+          }
+        }
+      }
+    },
+    "This week": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tuần này"
+          }
+        }
+      }
+    },
+    "Tied %lld times.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hai bên hòa nhau %lld lần."
+          }
+        }
+      }
+    },
+    "Tied once.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hai bên hòa nhau 1 lần."
+          }
+        }
+      }
+    },
+    "Tile color shows who won the point. The corner dot shows who served.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Màu ô cho biết bên ghi điểm. Chấm ở góc cho biết bên giao cầu."
+          }
+        }
+      }
+    },
+    "Tracking players": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang theo dõi người chơi"
+          }
+        }
+      }
+    },
+    "Training": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tập luyện"
+          }
+        }
+      }
+    },
+    "Training clip": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clip tập luyện"
+          }
+        }
+      }
+    },
+    "Try again": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thử lại"
+          }
+        }
+      }
+    },
+    "Unable to allocate a tracking buffer.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đủ bộ nhớ để theo dõi người chơi."
+          }
+        }
+      }
+    },
+    "Unable to allocate an image buffer.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đủ bộ nhớ để xử lý hình ảnh."
+          }
+        }
+      }
+    },
+    "Unanalyzed": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa phân tích"
+          }
+        }
+      }
+    },
+    "Undo": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoàn tác"
+          }
+        }
+      }
+    },
+    "Unexpected tracking model output.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được kết quả theo dõi người chơi."
+          }
+        }
+      }
+    },
+    "Unknown match duration.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa xác định được thời lượng trận."
+          }
+        }
+      }
+    },
+    "Unobserved": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa ghi nhận"
+          }
+        }
+      }
+    },
+    "Unreadable video frame.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được khung hình."
+          }
+        }
+      }
+    },
+    "Updating match sharing…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang cập nhật liên kết chia sẻ…"
+          }
+        }
+      }
+    },
+    "Upgrade Pro": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nâng cấp Pro"
+          }
+        }
+      }
+    },
+    "Upload a badminton video to see the score, replay rallies, and explore your movement.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải video cầu lông lên để xem tỉ số, phát lại từng pha và xem bạn di chuyển thế nào trên sân."
+          }
+        }
+      }
+    },
+    "Upload match video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải video trận đấu"
+          }
+        }
+      }
+    },
+    "Upload original and create link": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải bản gốc lên và tạo liên kết"
+          }
+        }
+      }
+    },
+    "Upload video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tải video lên"
+          }
+        }
+      }
+    },
+    "Uploaded": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tải lên"
+          }
+        }
+      }
+    },
+    "Uploading": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải lên"
+          }
+        }
+      }
+    },
+    "Uploading original video…": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang tải video gốc lên…"
+          }
+        }
+      }
+    },
+    "Video volume": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Âm lượng video"
+          }
+        }
+      }
+    },
+    "Videos": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video"
+          }
+        }
+      }
+    },
+    "Volume": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Âm lượng"
+          }
+        }
+      }
+    },
+    "W": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T"
+          }
+        }
+      }
+    },
+    "WINS": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "THẮNG"
+          }
+        }
+      }
+    },
+    "WON": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "THẮNG"
+          }
+        }
+      }
+    },
+    "Wait for the current operation to finish and try again.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đợi thao tác hiện tại hoàn tất rồi thử lại."
+          }
+        }
+      }
+    },
+    "Waiting to retry upload": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang chờ tải lại video gốc"
+          }
+        }
+      }
+    },
+    "Watch highlights": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem pha hay"
+          }
+        }
+      }
+    },
+    "Watch movement video": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xem video di chuyển"
+          }
+        }
+      }
+    },
+    "Weekly": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói tuần"
+          }
+        }
+      }
+    },
+    "Which side are you?": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn ở bên nào?"
+          }
+        }
+      }
+    },
+    "YESTERDAY": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HÔM QUA"
+          }
+        }
+      }
+    },
+    "YOU": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "BẠN"
+          }
+        }
+      }
+    },
+    "Yearly": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gói năm"
+          }
+        }
+      }
+    },
+    "You": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn"
+          }
+        }
+      }
+    },
+    "You can choose your side after analysis.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn có thể chọn bên sau khi phân tích."
+          }
+        }
+      }
+    },
+    "You need more analysis credits. Open Analysis credits to top up.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn cần thêm tín dụng. Mở mục tín dụng phân tích để nạp thêm."
+          }
+        }
+      }
+    },
+    "Your lead after each rally": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chênh lệch điểm của bạn sau mỗi pha"
+          }
+        }
+      }
+    },
+    "Your longest distance": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Những pha bạn chạy nhiều nhất"
+          }
+        }
+      }
+    },
+    "Zone percentages": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tỷ lệ thời gian theo vùng"
+          }
+        }
+      }
+    },
+    "one time": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "một lần"
+          }
+        }
+      }
+    },
+    "vs %@": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gặp %@"
+          }
+        }
+      }
+    },
+    "● YOU LOST": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "● BẠN THUA"
+          }
+        }
+      }
+    },
+    "● YOU WON": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "● BẠN THẮNG"
+          }
+        }
+      }
+    },
+    "Link Google": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liên kết Google"
+          }
+        }
+      }
+    },
+    "Keep your matches and credits. Use the same Google account on the web.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giữ nguyên trận đấu và credit. Dùng cùng tài khoản Google trên web."
+          }
+        }
+      }
+    },
+    "Sign in with the same Google account at rallytics.club/app to use your matches and credits on the web.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đăng nhập cùng tài khoản Google tại rallytics.club/app để dùng thư viện trận đấu và credit trên web."
+          }
+        }
+      }
+    },
+    "Google sign-in is not configured. Please update Rallytics.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chưa có cấu hình đăng nhập Google. Hãy cập nhật Rallytics."
+          }
+        }
+      }
+    },
+    "Google did not return a sign-in token. Please try again.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google chưa trả về thông tin đăng nhập. Hãy thử lại."
+          }
+        }
+      }
+    },
+    "This Google account is linked to another Rallytics account. Your matches and credits have not changed. Choose another Google account, or use Connect web to access this account with a code.": {
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Google này đã liên kết với tài khoản Rallytics khác. Trận đấu và credit vẫn được giữ nguyên. Hãy chọn Google khác hoặc dùng Kết nối web bằng mã."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

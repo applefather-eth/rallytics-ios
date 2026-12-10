@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+        A11111111111111111111111 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = A22222222222222222222222 /* GoogleSignIn */; };
+		0C6B9DDB7C9C62834EF6DC69 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 7C09B7CCD11216571AC45437 /* FirebaseStorage */; };
+		1D2F1C3BEBECED3A790A1508 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D5AFD5840474F7E3BD804FC0 /* Foundation.framework */; };
+		2718BCD6C40622527E52BCA1 /* MatchHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD77CED568E8F2EF58233C80 /* MatchHome.swift */; };
+		2EAE182E0EA5E7A4EE9E4BB4 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 75040CDD76C0912ABED87E6E /* FirebaseCore */; };
+		4266D80F908F57C77AA4C7D0 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 279330D90E94B20DD42BFE25 /* FirebaseMessaging */; };
+		5A7E974A0E1F0D7576B1B211 /* AnalysisBilling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 394FA0CA4C591E00E92330CF /* AnalysisBilling.swift */; };
+		67995191B797A89E4E246D5E /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C6CEAAB615D9D65BAE0DAFA7 /* Localizable.xcstrings */; };
+		6C9A4068E51EA756A3A693C7 /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 22AE1184073D4DC03259CFDE /* RevenueCatUI */; };
+		6F7D410C7C4AA3C3D565BC17 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B489CA4A10E8AD115A952592 /* Assets.xcassets */; };
+		9C07DB71EAAF073D7C6DB5EA /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 9A249DA122C18D64A24D2312 /* GoogleService-Info.plist */; };
+		A5D684DF15354859C2A21DCA /* BetterOnCourtApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5309CB63C08CB5F9251386F1 /* BetterOnCourtApp.swift */; };
+		AB5D5FFFB838673E5CBBB9D2 /* CloudVideos.swift in Sources */ = {isa = PBXBuildFile; fileRef = D35E389FDF3AD3507616183D /* CloudVideos.swift */; };
+		AF3300000000000000000001 /* FramePackage.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF3300000000000000000002 /* FramePackage.swift */; };
+		B5D1D8313DA7DAAC13E47B55 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 688AF0E17B244426BCD4BB22 /* RevenueCat */; };
+		B85A7E7008D2442786F100B0 /* CourtCalibration.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD7A506A053AAAECC7AE5930 /* CourtCalibration.swift */; };
+		BD807AD640DEEB4AA46D18C7 /* yolo11x-pose.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = A36230EF7A4A0B0A77F48ADC /* yolo11x-pose.mlpackage */; };
+		BE72F192BF49A8A632C72D89 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = BC8B38FB572FAA047423ADB6 /* InfoPlist.xcstrings */; };
+		C1F3813DA05ADCDF12770B0E /* OfflineMovement.swift in Sources */ = {isa = PBXBuildFile; fileRef = F79D28AD87EF8685B8092005 /* OfflineMovement.swift */; };
+		C527F93FAB0F4977BDCBC99D /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = A50FFAEA87BA4F0E8768211D /* FirebaseFirestore */; };
+		CC2CCEE5DF1AE8A4FCEA6E59 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 8B1ED552E54232EC08B68804 /* FirebaseAuth */; };
+		E0CCB294B09C43DF9D3EF28B /* RallyReview.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD5738AB8E3243FE808227E9 /* RallyReview.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0F9000000000000000000001 /* Public.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Public.xcconfig; sourceTree = SOURCE_ROOT; };
+		394FA0CA4C591E00E92330CF /* AnalysisBilling.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AnalysisBilling.swift; sourceTree = "<group>"; };
+		5309CB63C08CB5F9251386F1 /* BetterOnCourtApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BetterOnCourtApp.swift; sourceTree = "<group>"; };
+		9A249DA122C18D64A24D2312 /* GoogleService-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		A36230EF7A4A0B0A77F48ADC /* yolo11x-pose.mlpackage */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.mlpackage; name = "yolo11x-pose.mlpackage"; path = "../models/yolo11x-pose.mlpackage"; sourceTree = "<group>"; };
+		AF3300000000000000000002 /* FramePackage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FramePackage.swift; sourceTree = "<group>"; };
+		B489CA4A10E8AD115A952592 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC8B38FB572FAA047423ADB6 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		BD56408C5BC2491434B6E81A /* BetterOnCourt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BetterOnCourt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C6CEAAB615D9D65BAE0DAFA7 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		CD7A506A053AAAECC7AE5930 /* CourtCalibration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CourtCalibration.swift; sourceTree = "<group>"; };
+		D35E389FDF3AD3507616183D /* CloudVideos.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CloudVideos.swift; sourceTree = "<group>"; };
+		D5AFD5840474F7E3BD804FC0 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		DD77CED568E8F2EF58233C80 /* MatchHome.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MatchHome.swift; sourceTree = "<group>"; };
+		F79D28AD87EF8685B8092005 /* OfflineMovement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OfflineMovement.swift; sourceTree = "<group>"; };
+		FD5738AB8E3243FE808227E9 /* RallyReview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RallyReview.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E5915F84D0FD5DB8784A0FA2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A11111111111111111111111 /* GoogleSignIn in Frameworks */,
+                1D2F1C3BEBECED3A790A1508 /* Foundation.framework in Frameworks */,
+				2EAE182E0EA5E7A4EE9E4BB4 /* FirebaseCore in Frameworks */,
+				CC2CCEE5DF1AE8A4FCEA6E59 /* FirebaseAuth in Frameworks */,
+				0C6B9DDB7C9C62834EF6DC69 /* FirebaseStorage in Frameworks */,
+				C527F93FAB0F4977BDCBC99D /* FirebaseFirestore in Frameworks */,
+				4266D80F908F57C77AA4C7D0 /* FirebaseMessaging in Frameworks */,
+				B5D1D8313DA7DAAC13E47B55 /* RevenueCat in Frameworks */,
+				6C9A4068E51EA756A3A693C7 /* RevenueCatUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0229BBFE45EB11BC2B5ED44A = {
+			isa = PBXGroup;
+			children = (
+				8E510B14F2D7C29E55A2A231 /* Products */,
+				4490BB53ECB8DA140F047C52 /* Frameworks */,
+				50CB211BACCE545176D5D822 /* BetterOnCourt */,
+				A36230EF7A4A0B0A77F48ADC /* yolo11x-pose.mlpackage */,
+			);
+			sourceTree = "<group>";
+		};
+		4490BB53ECB8DA140F047C52 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4B50D6A885F3E5B180B46FF5 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4B50D6A885F3E5B180B46FF5 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				D5AFD5840474F7E3BD804FC0 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		50CB211BACCE545176D5D822 /* BetterOnCourt */ = {
+			isa = PBXGroup;
+			children = (
+				5309CB63C08CB5F9251386F1 /* BetterOnCourtApp.swift */,
+				D35E389FDF3AD3507616183D /* CloudVideos.swift */,
+				AF3300000000000000000002 /* FramePackage.swift */,
+				FD5738AB8E3243FE808227E9 /* RallyReview.swift */,
+				9A249DA122C18D64A24D2312 /* GoogleService-Info.plist */,
+				B489CA4A10E8AD115A952592 /* Assets.xcassets */,
+				DD77CED568E8F2EF58233C80 /* MatchHome.swift */,
+				F79D28AD87EF8685B8092005 /* OfflineMovement.swift */,
+				CD7A506A053AAAECC7AE5930 /* CourtCalibration.swift */,
+				394FA0CA4C591E00E92330CF /* AnalysisBilling.swift */,
+				C6CEAAB615D9D65BAE0DAFA7 /* Localizable.xcstrings */,
+				BC8B38FB572FAA047423ADB6 /* InfoPlist.xcstrings */,
+			);
+			path = BetterOnCourt;
+			sourceTree = "<group>";
+		};
+		8E510B14F2D7C29E55A2A231 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BD56408C5BC2491434B6E81A /* BetterOnCourt.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B01F7D070CC56C7B91409A41 /* BetterOnCourt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7DDCD5A4A227A21E4B531424 /* Build configuration list for PBXNativeTarget "BetterOnCourt" */;
+			buildPhases = (
+				2A91406C03CEA6BEF7DB7B51 /* Sources */,
+				E5915F84D0FD5DB8784A0FA2 /* Frameworks */,
+				C113D74F78864411BE35C9CE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BetterOnCourt;
+			packageProductDependencies = (
+                A22222222222222222222222 /* GoogleSignIn */,
+				75040CDD76C0912ABED87E6E /* FirebaseCore */,
+				8B1ED552E54232EC08B68804 /* FirebaseAuth */,
+				7C09B7CCD11216571AC45437 /* FirebaseStorage */,
+				A50FFAEA87BA4F0E8768211D /* FirebaseFirestore */,
+				279330D90E94B20DD42BFE25 /* FirebaseMessaging */,
+				688AF0E17B244426BCD4BB22 /* RevenueCat */,
+				22AE1184073D4DC03259CFDE /* RevenueCatUI */,
+			);
+			productName = BetterOnCourt;
+			productReference = BD56408C5BC2491434B6E81A /* BetterOnCourt.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3113F53684A35AD3F3E79315 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					B01F7D070CC56C7B91409A41 = {
+						SystemCapabilities = {
+							com.apple.BackgroundModes = {
+								enabled = 1;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 1;
+							};
+							com.apple.Push = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = C16B0FBDCD3C37E95D8B7FC6 /* Build configuration list for PBXProject "BetterOnCourt" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				vi,
+			);
+			mainGroup = 0229BBFE45EB11BC2B5ED44A;
+			packageReferences = (
+                A33333333333333333333333 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				C47750524136761005463B89 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				F1FF3CB6182BCECBE7FA2E1E /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+			);
+			productRefGroup = 8E510B14F2D7C29E55A2A231 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B01F7D070CC56C7B91409A41 /* BetterOnCourt */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C113D74F78864411BE35C9CE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C07DB71EAAF073D7C6DB5EA /* GoogleService-Info.plist in Resources */,
+				6F7D410C7C4AA3C3D565BC17 /* Assets.xcassets in Resources */,
+				67995191B797A89E4E246D5E /* Localizable.xcstrings in Resources */,
+				BE72F192BF49A8A632C72D89 /* InfoPlist.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A91406C03CEA6BEF7DB7B51 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5D684DF15354859C2A21DCA /* BetterOnCourtApp.swift in Sources */,
+				AB5D5FFFB838673E5CBBB9D2 /* CloudVideos.swift in Sources */,
+				AF3300000000000000000001 /* FramePackage.swift in Sources */,
+				E0CCB294B09C43DF9D3EF28B /* RallyReview.swift in Sources */,
+				2718BCD6C40622527E52BCA1 /* MatchHome.swift in Sources */,
+				C1F3813DA05ADCDF12770B0E /* OfflineMovement.swift in Sources */,
+				BD807AD640DEEB4AA46D18C7 /* yolo11x-pose.mlpackage in Sources */,
+				B85A7E7008D2442786F100B0 /* CourtCalibration.swift in Sources */,
+				5A7E974A0E1F0D7576B1B211 /* AnalysisBilling.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0516B53EB7EBCAABA4A47FF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BetterOnCourt/BetterOnCourt.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BetterOnCourt/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RALLYTICS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = BetterOnCourt;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1D459548B0A92F68CFE6F85A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0F9000000000000000000001 /* Public.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "$(RALLYTICS_DEVELOPMENT_TEAM)";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		26C3645B65E1B633BDEA17CC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0F9000000000000000000001 /* Public.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "$(RALLYTICS_DEVELOPMENT_TEAM)";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A4117FA40E0E30BAF33EFA88 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = BetterOnCourt/BetterOnCourt.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BetterOnCourt/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(RALLYTICS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = BetterOnCourt;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7DDCD5A4A227A21E4B531424 /* Build configuration list for PBXNativeTarget "BetterOnCourt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4117FA40E0E30BAF33EFA88 /* Release */,
+				0516B53EB7EBCAABA4A47FF0 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C16B0FBDCD3C37E95D8B7FC6 /* Build configuration list for PBXProject "BetterOnCourt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				26C3645B65E1B633BDEA17CC /* Debug */,
+				1D459548B0A92F68CFE6F85A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+        A33333333333333333333333 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+            isa = XCRemoteSwiftPackageReference;
+            repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+            requirement = { kind = exactVersion; version = 10.1.0; };
+        };
+		C47750524136761005463B89 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 12.9.0;
+			};
+		};
+		F1FF3CB6182BCECBE7FA2E1E /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 5.103.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+        A22222222222222222222222 /* GoogleSignIn */ = {
+            isa = XCSwiftPackageProductDependency;
+            package = A33333333333333333333333 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+            productName = GoogleSignIn;
+        };
+		22AE1184073D4DC03259CFDE /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F1FF3CB6182BCECBE7FA2E1E /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCatUI;
+		};
+		279330D90E94B20DD42BFE25 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C47750524136761005463B89 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		688AF0E17B244426BCD4BB22 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F1FF3CB6182BCECBE7FA2E1E /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		75040CDD76C0912ABED87E6E /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C47750524136761005463B89 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		7C09B7CCD11216571AC45437 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C47750524136761005463B89 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		8B1ED552E54232EC08B68804 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C47750524136761005463B89 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		A50FFAEA87BA4F0E8768211D /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C47750524136761005463B89 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3113F53684A35AD3F3E79315 /* Project object */;
+}

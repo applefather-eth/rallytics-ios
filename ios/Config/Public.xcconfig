@@ -1,0 +1,9 @@
+// Safe defaults for public source builds. Copy Local.xcconfig.example to Local.xcconfig.
+RALLYTICS_BUNDLE_IDENTIFIER = org.example.rallytics
+RALLYTICS_DEVELOPMENT_TEAM =
+RALLYTICS_GOOGLE_CALLBACK_SCHEME = org.example.rallytics.google-oauth
+RALLYTICS_REVENUECAT_API_KEY =
+RALLYTICS_BALANCE_URL =
+RALLYTICS_LEGACY_BACKEND_URL =
+RALLYTICS_SHARE_HOST = rallytics.example.invalid
+#include? "Local.xcconfig"
