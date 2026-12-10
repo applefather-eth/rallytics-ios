@@ -1,0 +1,43 @@
+name: Verify public iOS archive
+on:
+  push:
+    branches: [dot/archive-verification]
+    paths: ['.github/workflows/verify-ios-archive.yml']
+permissions:
+  contents: read
+concurrency:
+  group: rallytics-public-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: macos-26
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Prepare compile-only configuration and model
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e ios/BetterOnCourt/GoogleService-Info.plist
+          cp ios/BetterOnCourt/GoogleService-Info.plist.example ios/BetterOnCourt/GoogleService-Info.plist
+          xcodebuild -version
+          bash ios/scripts/prepare-movement-model.sh
+      - name: Build unsigned iOS archive and verify bundled movement model
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/Rallytics.xcarchive"
+          xcodebuild -project ios/BetterOnCourt.xcodeproj \
+            -scheme BetterOnCourt -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$archive" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO archive -quiet
+          test -f "$archive/Info.plist"
+          app="$archive/Products/Applications/BetterOnCourt.app"
+          test -d "$app"
+          test -f "$app/GoogleService-Info.plist"
+          test -d "$app/yolo11x-pose.mlmodelc"
+          echo 'Verified unsigned archive with bundled YOLO11x pose model.'
+          echo 'Compile-only Firebase stub. No signing, upload or distribution.'
